@@ -1,0 +1,50 @@
+
+#hud {
+  position: absolute;
+  inset: 0;
+  padding: 28px;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 5, 12, 0.55),
+    transparent 25%,
+    transparent 75%,
+    rgba(0, 5, 12, 0.65)
+  );
+}
+
+.game-title {
+  font-size: 24px;
+  letter-spacing: 7px;
+  color: #9cecff;
+  text-shadow: 0 0 15px #1688bb;
+}
+
+#objective {
+  margin-top: 18px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #9ebdce;
+}
+
+#message {
+  position: absolute;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #d9f4ff;
+  font-size: 15px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 12px #000;
+}
+
+#prompt {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #83eaff;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px #1688bb;
+}
